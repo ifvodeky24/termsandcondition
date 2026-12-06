@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Duwit Privacy Policy</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* VOICE: calm, plain legal notice from a small app maker
+   IDEA: a well-set policy leaflet, one column, clear headings
+   PICTURE: the Duwit mark beside the title, nothing else decorative
+   COLOUR and TYPE: white or deep night, ink, Duwit blue #1A5FD0; Plus Jakarta Sans
+   LAYOUT: language switch, title, summary box, numbered-free sections */
+      :root {
+        color-scheme: light dark;
+        --bg: light-dark(#ffffff, #0e1514);
+        --ink: light-dark(#0f1b1a, #e8efee);
+        --muted: light-dark(#5b6b68, #9fb0ad);
+        --blue: light-dark(#1a5fd0, #7fb0ff);
+        --soft: light-dark(#eef4fd, #16222b);
+        --line: light-dark(#e3e9e7, #24312f);
+      }
+      :root[data-theme="light"] {
+        color-scheme: light;
+      }
+      :root[data-theme="dark"] {
+        color-scheme: dark;
+      }
+      * {
+        box-sizing: border-box;
+        min-width: 0;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          16px/1.6 "Plus Jakarta Sans",
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          Roboto,
+          sans-serif;
+        overflow-x: clip;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: clamp(20px, 4vw, 48px) 20px 64px;
+      }
+      h1 {
+        font-size: clamp(28px, 5vw, 38px);
+        line-height: 1.1;
+        margin: 0;
+        text-wrap: balance;
+      }
+      h2 {
+        font-size: 19px;
+        line-height: 1.3;
+        margin: 32px 0 8px;
+      }
+      p,
+      li {
+        color: var(--ink);
+      }
+      ul {
+        padding-left: 22px;
+        margin: 8px 0;
+      }
+      li {
+        margin: 4px 0;
+      }
+      a {
+        color: var(--blue);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <style>
+        .top {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 12px;
+          margin-bottom: 28px;
+        }
+        .brand {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          font-weight: 700;
+          font-size: 18px;
+          color: var(--blue);
+        }
+        .switch {
+          display: flex;
+          border: 1.5px solid var(--line);
+          border-radius: 22px;
+          padding: 3px;
+        }
+        .switch button {
+          font: inherit;
+          font-size: 14px;
+          font-weight: 600;
+          border: 0;
+          background: none;
+          color: var(--muted);
+          min-height: 38px;
+          min-width: 52px;
+          padding: 0 14px;
+          border-radius: 18px;
+          cursor: pointer;
+        }
+        .switch button[aria-pressed="true"] {
+          background: var(--blue);
+          color: #fff;
+        }
+        .switch button:focus-visible {
+          outline: 2px solid var(--blue);
+          outline-offset: 2px;
+        }
+        .meta {
+          color: var(--muted);
+          font-size: 14px;
+          margin: 10px 0 0;
+        }
+        .sum {
+          background: var(--soft);
+          border-radius: 16px;
+          padding: 16px 20px;
+          margin: 24px 0 8px;
+        }
+        .sum ul {
+          margin: 6px 0 0;
+        }
+        article[hidden] {
+          display: none;
+        }
+      </style>
+      <div class="top">
+        <div class="brand">
+          <svg width="34" height="34" viewBox="0 0 512 512" aria-hidden="true">
+            <defs>
+              <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#2F7CF0" />
+                <stop offset="1" stop-color="#0F46A8" />
+              </linearGradient>
+            </defs>
+            <rect width="512" height="512" rx="112" fill="url(#g)" />
+            <path
+              d="M171 152H247A104 104 0 0 1 247 360H171Z"
+              fill="#fff"
+              stroke="#fff"
+              stroke-width="19"
+              stroke-linejoin="round"
+            />
+            <circle cx="261" cy="256" r="47" fill="#F5BD2E" />
+            <circle cx="261" cy="256" r="28" fill="#FCDB73" />
+          </svg>
+          Duwit
+        </div>
+        <div class="switch" role="group" aria-label="Bahasa / Language">
+          <button type="button" id="b-id" aria-pressed="true">ID</button>
+          <button type="button" id="b-en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+
+      <article id="id" lang="id">
+        <h1>Kebijakan Privasi Duwit</h1>
+        <p class="meta">Berlaku mulai 6 Desember 2026</p>
+
+        <div class="sum">
+          <strong>Ringkasnya</strong>
+          <ul>
+            <li>
+              Semua catatan keuanganmu disimpan di HP-mu. Duwit tidak punya
+              server untuk menyimpannya dan tidak memakai akun.
+            </li>
+            <li>
+              Duwit memakai layanan Google Firebase untuk laporan crash dan
+              statistik pemakaian. Nominal, deskripsi, dan nama kategori tidak
+              pernah dikirim.
+            </li>
+            <li>Duwit tidak menjual data dan tidak menampilkan iklan.</li>
+          </ul>
+        </div>
+
+        <h2>Siapa kami</h2>
+        <p>
+          Duwit adalah aplikasi pencatat keuangan pribadi untuk Android.
+          Kebijakan ini menjelaskan data apa yang dipakai Duwit, untuk apa, dan
+          pilihan yang kamu punya.
+        </p>
+
+        <h2>Data yang kamu catat</h2>
+        <p>
+          Transaksi, anggaran, kategori, sumber pemasukan, tagihan berulang,
+          foto struk, dan pengaturan aplikasi disimpan hanya di penyimpanan
+          aplikasi di HP-mu. Data ini tidak dikirim ke kami atau ke pihak lain.
+        </p>
+        <p>
+          Jika pencadangan Android (Google One / Google Drive) aktif di HP-mu,
+          Android dapat ikut mencadangkan data aplikasi ke akun Google-mu,
+          sesuai pengaturan HP. Pencadangan ini diatur oleh Android dan akun
+          Google-mu, bukan oleh Duwit.
+        </p>
+
+        <h2>Izin yang diminta</h2>
+        <ul>
+          <li>
+            <strong>Akses notifikasi (pilihan).</strong> Untuk fitur "Catat
+            otomatis dari notifikasi". Duwit hanya membaca notifikasi dari
+            aplikasi pembayaran yang didukung (GoPay, DANA, OVO, ShopeePay, BSI,
+            BCA, Livin' by Mandiri, BRImo), mengambil nominal dan keterangannya,
+            lalu menyimpannya sebagai transaksi yang menunggu kategori.
+            Notifikasi dari aplikasi lain diabaikan. Semua diproses di HP dan
+            tidak dikirim ke mana pun. Kamu bisa mencabut izin ini kapan saja di
+            pengaturan Android.
+          </li>
+          <li>
+            <strong>Kamera (pilihan).</strong> Untuk memotret dan memindai
+            struk. Teks struk dibaca langsung di HP dengan ML Kit milik Google,
+            tanpa mengirim foto ke internet. Foto struk disimpan di HP.
+          </li>
+          <li>
+            <strong>Notifikasi.</strong> Untuk pengingat yang kamu nyalakan
+            sendiri, misalnya pengingat mencatat harian dan peringatan anggaran.
+          </li>
+        </ul>
+
+        <h2>Kunci aplikasi</h2>
+        <p>
+          PIN Duwit disimpan sebagai hash di HP, bukan sebagai angka aslinya.
+          Sidik jari, wajah, dan kunci layar HP diperiksa oleh sistem Android.
+          Duwit hanya menerima hasil berhasil atau gagal, tidak pernah data
+          biometrikmu.
+        </p>
+
+        <h2>Layanan pihak ketiga</h2>
+        <p>Duwit memakai beberapa layanan Google Firebase:</p>
+        <ul>
+          <li>
+            <strong>Firebase Crashlytics</strong>, untuk laporan saat aplikasi
+            error atau berhenti mendadak. Isinya jejak error, model dan versi
+            Android HP, versi aplikasi, dan pengenal instalasi.
+          </li>
+          <li>
+            <strong>Google Analytics for Firebase</strong>, untuk statistik
+            pemakaian, misalnya halaman yang dibuka, jenis aksi (seperti
+            "transaksi ditambahkan" beserta jenis dan sumbernya), dan pengaturan
+            yang diganti (tema, bahasa, mata uang). Google juga dapat
+            mengumpulkan pengenal instance aplikasi, info perangkat, dan
+            perkiraan lokasi tingkat negara atau kota dari alamat IP.
+          </li>
+          <li>
+            <strong>Firebase Realtime Database</strong>, hanya untuk mengambil
+            alamat halaman kebijakan privasi ini. Tidak ada data pengguna yang
+            dikirim ke database.
+          </li>
+        </ul>
+        <p>
+          Nominal, deskripsi, nama kategori, nama sumber pemasukan, isi
+          notifikasi, dan foto struk tidak pernah dikirim ke layanan-layanan
+          ini. Data diproses oleh Google sesuai
+          <a href="https://policies.google.com/privacy"
+            >Kebijakan Privasi Google</a
+          >
+          dan
+          <a href="https://firebase.google.com/support/privacy"
+            >ketentuan privasi Firebase</a
+          >.
+        </p>
+
+        <h2>Berbagi dan menjual data</h2>
+        <p>
+          Kami tidak menjual, menyewakan, atau menukar data pribadimu. Data
+          hanya mengalir ke Google sebagai penyedia layanan di atas. File ekspor
+          (CSV atau Excel) hanya dibuat saat kamu memintanya, dan kamu sendiri
+          yang memilih ke mana file itu dikirim.
+        </p>
+
+        <h2>Penyimpanan dan penghapusan</h2>
+        <p>
+          Data di HP tersimpan sampai kamu menghapusnya di aplikasi, menghapus
+          penyimpanan aplikasi, atau meng-uninstall Duwit. Data crash dan
+          statistik disimpan oleh Google untuk jangka waktu terbatas sesuai
+          pengaturan retensi Firebase, lalu dihapus otomatis.
+        </p>
+
+        <h2>Keamanan</h2>
+        <p>
+          Kami berupaya menjaga datamu: data disimpan di area privat aplikasi,
+          kunci aplikasi dapat dinyalakan, dan isi aplikasi disembunyikan dari
+          daftar aplikasi terbuka saat kunci aktif. Namun tidak ada sistem yang
+          sepenuhnya aman, jadi jaga juga keamanan HP-mu.
+        </p>
+
+        <h2>Anak-anak</h2>
+        <p>
+          Duwit tidak ditujukan untuk anak di bawah 13 tahun, dan kami tidak
+          dengan sengaja mengumpulkan data dari mereka.
+        </p>
+
+        <h2>Perubahan kebijakan</h2>
+        <p>
+          Kebijakan ini dapat diperbarui. Versi terbaru selalu ada di halaman
+          ini, dengan tanggal berlaku di bagian atas.
+        </p>
+
+        <h2>Hubungi kami</h2>
+        <p>
+          Pertanyaan tentang privasi bisa dikirim ke:
+          <a href="mailto:official.daily.apps@gmail.com"
+            >official.daily.apps@gmail.com</a
+          >
+        </p>
+      </article>
+
+      <article id="en" lang="en" hidden>
+        <h1>Duwit Privacy Policy</h1>
+        <p class="meta">Effective from 6 December 2026</p>
+
+        <div class="sum">
+          <strong>In short</strong>
+          <ul>
+            <li>
+              All your financial records are stored on your phone. Duwit has no
+              server to keep them and no accounts.
+            </li>
+            <li>
+              Duwit uses Google Firebase for crash reports and usage statistics.
+              Amounts, descriptions and category names are never sent.
+            </li>
+            <li>Duwit does not sell data and shows no ads.</li>
+          </ul>
+        </div>
+
+        <h2>Who we are</h2>
+        <p>
+          Duwit is a personal finance tracker for Android. This policy explains
+          what data Duwit uses, why, and the choices you have.
+        </p>
+
+        <h2>Data you record</h2>
+        <p>
+          Transactions, budgets, categories, income sources, recurring bills,
+          receipt photos and app settings are stored only in the app's storage
+          on your phone. This data is not sent to us or to anyone else.
+        </p>
+        <p>
+          If Android backup (Google One / Google Drive) is turned on for your
+          phone, Android may include the app's data in a backup to your Google
+          account, as set on your phone. That backup is handled by Android and
+          your Google account, not by Duwit.
+        </p>
+
+        <h2>Permissions</h2>
+        <ul>
+          <li>
+            <strong>Notification access (optional).</strong> For "Record from
+            notifications". Duwit only reads notifications from supported
+            payment apps (GoPay, DANA, OVO, ShopeePay, BSI, BCA, Livin' by
+            Mandiri, BRImo), takes the amount and its description, and saves
+            them as transactions waiting for a category. Notifications from
+            other apps are ignored. Everything is processed on your phone and
+            sent nowhere. You can turn this access off at any time in Android
+            settings.
+          </li>
+          <li>
+            <strong>Camera (optional).</strong> To photograph and scan receipts.
+            Receipt text is read on the phone with Google's ML Kit, without
+            sending the photo over the internet. Receipt photos are stored on
+            your phone.
+          </li>
+          <li>
+            <strong>Notifications.</strong> For reminders you turn on yourself,
+            such as the daily reminder and budget alerts.
+          </li>
+        </ul>
+
+        <h2>App lock</h2>
+        <p>
+          Your Duwit PIN is stored on the phone as a hash, not as the digits
+          themselves. Fingerprint, face and the phone's screen lock are checked
+          by Android. Duwit only receives whether the check succeeded, never
+          your biometric data.
+        </p>
+
+        <h2>Third-party services</h2>
+        <p>Duwit uses these Google Firebase services:</p>
+        <ul>
+          <li>
+            <strong>Firebase Crashlytics</strong>, for reports when the app
+            errors or stops unexpectedly. They contain the error trace, the
+            phone's model and Android version, the app version and an
+            installation identifier.
+          </li>
+          <li>
+            <strong>Google Analytics for Firebase</strong>, for usage statistics
+            such as screens opened, kinds of actions (for example "transaction
+            added" with its type and source) and settings changed (theme,
+            language, currency). Google may also collect an app instance
+            identifier, device information and an approximate country or
+            city-level location derived from the IP address.
+          </li>
+          <li>
+            <strong>Firebase Realtime Database</strong>, only to fetch the
+            address of this privacy policy page. No user data is sent to the
+            database.
+          </li>
+        </ul>
+        <p>
+          Amounts, descriptions, category and income source names, notification
+          contents and receipt photos are never sent to these services. Google
+          processes this data under the
+          <a href="https://policies.google.com/privacy"
+            >Google Privacy Policy</a
+          >
+          and the
+          <a href="https://firebase.google.com/support/privacy"
+            >Firebase privacy terms</a
+          >.
+        </p>
+
+        <h2>Sharing and selling data</h2>
+        <p>
+          We do not sell, rent or trade your personal data. Data only goes to
+          Google as the service provider named above. Export files (CSV or
+          Excel) are created only when you ask for them, and you choose where
+          they go.
+        </p>
+
+        <h2>Retention and deletion</h2>
+        <p>
+          Data on your phone stays until you delete it in the app, clear the
+          app's storage or uninstall Duwit. Crash and usage data are kept by
+          Google for a limited time under Firebase's retention settings and then
+          deleted automatically.
+        </p>
+
+        <h2>Security</h2>
+        <p>
+          We work to protect your data: it is kept in the app's private storage,
+          an app lock is available, and the app's content is hidden from the
+          recent apps screen while the lock is on. No system is completely
+          secure, so please keep your phone secure as well.
+        </p>
+
+        <h2>Children</h2>
+        <p>
+          Duwit is not meant for children under 13, and we do not knowingly
+          collect their data.
+        </p>
+
+        <h2>Changes to this policy</h2>
+        <p>
+          This policy may be updated. The latest version is always on this page,
+          with its effective date at the top.
+        </p>
+
+        <h2>Contact us</h2>
+        <p>
+          Questions about privacy can be sent to:
+          <a href="mailto:official.daily.apps@gmail.com"
+            >official.daily.apps@gmail.com</a
+          >
+        </p>
+      </article>
+    </main>
+    <script>
+      {
+        const pick = (lang) => {
+          const en = lang === "en";
+          document.getElementById("en").hidden = !en;
+          document.getElementById("id").hidden = en;
+          document
+            .getElementById("b-en")
+            .setAttribute("aria-pressed", String(en));
+          document
+            .getElementById("b-id")
+            .setAttribute("aria-pressed", String(!en));
+          document.documentElement.lang = en ? "en" : "id";
+          document.title = en
+            ? "Duwit Privacy Policy"
+            : "Kebijakan Privasi Duwit";
+        };
+        // Order: ?lang=en|id (from the app), then #en|#id, then the device language.
+        let lang = null;
+        try {
+          lang = new URLSearchParams(location.search).get("lang");
+        } catch (e) {}
+        if (!lang) lang = location.hash.replace("#", "");
+        if (lang !== "en" && lang !== "id") {
+          const nav = (navigator.language || "id").toLowerCase();
+          lang = nav.startsWith("id") || nav.startsWith("in") ? "id" : "en";
+        }
+        pick(lang);
+        document
+          .getElementById("b-id")
+          .addEventListener("click", () => pick("id"));
+        document
+          .getElementById("b-en")
+          .addEventListener("click", () => pick("en"));
+      }
+    </script>
+  </body>
+</html>
